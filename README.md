@@ -7,6 +7,16 @@ A **multilayer switch (CORE-SWITCH)** routes between them through SVIs.
 
 **Status:** ✅ v1.0.0, working and tested (routing between VLAN 20 and VLAN 23 verified).
 
+## Skills demonstrated
+
+| Skill | Proof in this repo |
+| --- | --- |
+| Segment a network by department | VLAN 20 (Marketing) and VLAN 23 (Accounting), with an addressing plan: [TP02-plan_v1.0.0.md](TP02-plan_v1.0.0.md) |
+| Route between VLANs | SVIs + `ip routing` on the multilayer CORE-SWITCH: [TP02_v1.0.0.pkt](TP02_v1.0.0.pkt) |
+| Secure access ports | PortFast + BPDU Guard on user ports, unused port parked in VLAN 998 and shut down: [Switches](#switches) |
+| Test and prove the result | Pings before and after configuration, TTL 128 → 127 shows one routing hop: [Results](#results) |
+| Troubleshoot and document mistakes | VLAN mismatches found with CDP, fixed and explained: [TP02-synthese_v1.0.0.md](TP02-synthese_v1.0.0.md) |
+
 ---
 
 ## Topology
